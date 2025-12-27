@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ====== SEARCH SECTION ====== -->
+    <div id="search-section" class="controls">
+        <input type="text" id="city-input" placeholder="City, State or ZIP (e.g. Austin, TX or 78701)">
+        <button id="search-btn">Search</button>
+        <button id="location-btn">Use My Location</button>
+    </div>
+
+    <!-- ====== CURRENT WEATHER RESULT ====== -->
+    <div id="weather-result" class="hidden">
+        <h2 id="city-name"></h2>
+        <img id="weather-icon" src="" alt="Weather icon">
+        <p id="temperature"></p>
+        <p id="description"></p>
+    </div>
+
+    <!-- ====== 5-DAY FORECAST ====== -->
+    <div id="forecast-wrapper" class="hidden">
+        <div id="forecast"></div>
+    </div>
+
+    <!-- ====== SCRIPT ====== -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Ignore PHP files
+*.php
+
+# Ignore OS and IDE files
+.DS_Store
+.vscode/
