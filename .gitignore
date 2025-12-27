@@ -1,5 +1,5 @@
 # Ignore PHP files
-*.php
+config.php
 
 # Ignore OS and IDE files
 .DS_Store
